@@ -10,11 +10,21 @@ extern const char* digitTextures[];
 
 void KaleidoScope_DrawQuestStatus(PlayState* play, GraphicsContext* gfxCtx) {
 
+    /// Piece of Heart Colours
+    /*
     static s16 D_8082A070[][4] = {
         { 255, 0, 0, 255 },
         { 255, 70, 0, 150 },
         { 255, 70, 0, 150 },
         { 255, 0, 0, 255 },
+    };
+    */
+    // MDTA Changed Piece of Heart colours to white for re-texturing.
+    static s16 D_8082A070[][4] = {
+        { 255, 255, 255, 255 },
+        { 255, 255, 255, 190 },
+        { 255, 255, 255, 190 },
+        { 255, 255, 255, 255 },
     };
     static s16 D_8082A090[][3] = {
         { 0, 0, 0 },  { 0, 0, 0 },  { 0, 0, 0 },    { 0, 0, 0 },   { 0, 0, 0 },   { 0, 0, 0 },
@@ -373,6 +383,7 @@ void KaleidoScope_DrawQuestStatus(PlayState* play, GraphicsContext* gfxCtx) {
     for (sp218 = 0; sp218 < QUEST_KOKIRI_EMERALD - QUEST_SONG_MINUET; sp218++, sp21A += 4) {
         if (CHECK_QUEST_ITEM(sp218 + QUEST_SONG_MINUET)) {
             if ((sp218 + QUEST_SONG_MINUET) == sp216) {
+                /* MDTA Commented out to stop song icons from expanding when selected.
                 pauseCtx->questVtx[sp21A + 0].v.ob[0] = pauseCtx->questVtx[sp21A + 2].v.ob[0] =
                     pauseCtx->questVtx[sp21A + 0].v.ob[0] - 2;
 
@@ -384,6 +395,7 @@ void KaleidoScope_DrawQuestStatus(PlayState* play, GraphicsContext* gfxCtx) {
 
                 pauseCtx->questVtx[sp21A + 2].v.ob[1] = pauseCtx->questVtx[sp21A + 3].v.ob[1] =
                     pauseCtx->questVtx[sp21A + 2].v.ob[1] - 4;
+                    */
             }
 
             gDPSetPrimColor(POLY_OPA_DISP++, 0, 0, D_8082A164[sp218], D_8082A17C[sp218], D_8082A194[sp218],

@@ -2982,20 +2982,401 @@ static s16 D_8082B12C[] = { -114, 12, 44, 76 };
 
 static u8 D_8082B134[] = { 1, 5, 9, 13 };
 
+
+/// MDTA
+/* ========================================================================= */
+/* Quest Status Layout - Definitions                                         */
+/* ========================================================================= */
+
+/* Medallions */
+#define FOREST_MEDALLION_X 82       // 74
+#define FOREST_MEDALLION_Y 34       // 38
+#define FOREST_MEDALLION_SIZE 24    // 24
+
+#define FIRE_MEDALLION_X 82         // 74
+#define FIRE_MEDALLION_Y 4          // 6
+#define FIRE_MEDALLION_SIZE 24      // 24
+
+#define WATER_MEDALLION_X 56        // 46
+#define WATER_MEDALLION_Y -12       // -12
+#define WATER_MEDALLION_SIZE 24     // 24
+
+#define SPIRIT_MEDALLION_X 30       // 18
+#define SPIRIT_MEDALLION_Y 4        // 6
+#define SPIRIT_MEDALLION_SIZE 24    // 24
+
+#define SHADOW_MEDALLION_X 30       // 18    
+#define SHADOW_MEDALLION_Y 34       // 38
+#define SHADOW_MEDALLION_SIZE 24    // 24
+
+#define LIGHT_MEDALLION_X 56        // 46
+#define LIGHT_MEDALLION_Y 50        // 56
+#define LIGHT_MEDALLION_SIZE 24     // 24
+
+/* Warp Songs */
+#define MINUET_X -104       // -108
+#define MINUET_Y -19        // -20
+#define MINUET_SIZE 24      // 24
+
+#define BOLERO_X -86        // -90
+#define BOLERO_Y -19        // -20
+#define BOLERO_SIZE 24      // 24
+
+#define SERENADE_X -68      // -72
+#define SERENADE_Y -19      // -20
+#define SERENADE_SIZE 24    // 24
+
+#define REQUIEM_X -50       // -54
+#define REQUIEM_Y -19       // -20
+#define REQUIEM_SIZE 24     // 24
+
+#define NOCTURNE_X -32      // -36
+#define NOCTURNE_Y -19      // -20
+#define NOCTURNE_SIZE 24    // 24
+
+#define PRELUDE_X -14       // -18
+#define PRELUDE_Y -19       // -20
+#define PRELUDE_SIZE 24     // 24
+
+/* Songs */
+#define ZELDAS_LULLABY_X -104   // -108
+#define ZELDAS_LULLABY_Y 1      // 2
+#define ZELDAS_LULLABY_SIZE 24  // 24
+
+#define EPONAS_SONG_X -86       // -90
+#define EPONAS_SONG_Y 1         // 2
+#define EPONAS_SONG_SIZE 24     // 24
+
+#define SARIAS_SONG_X -68       // -72
+#define SARIAS_SONG_Y 1         // 2
+#define SARIAS_SONG_SIZE 24     // 24
+
+#define SUNS_SONG_X -50         // -54
+#define SUNS_SONG_Y 1           // 2
+#define SUNS_SONG_SIZE 24       // 24
+
+#define SONG_OF_TIME_X -32      // -36
+#define SONG_OF_TIME_Y 1        // 2
+#define SONG_OF_TIME_SIZE 24    // 24
+
+#define SONG_OF_STORMS_X -14    // -18
+#define SONG_OF_STORMS_Y 1      // 2
+#define SONG_OF_STORMS_SIZE 24  // 24
+
+/* Spiritual Stones */
+#define KOKIRI_EMERALD_X 30         // 20
+#define KOKIRI_EMERALD_Y -42        // -46
+#define KOKIRI_EMERALD_SIZE 24      // 24
+
+#define GORON_RUBY_X 56             // 46
+#define GORON_RUBY_Y -42            // -46
+#define GORON_RUBY_SIZE 24          // 24
+
+#define ZORA_SAPPHIRE_X 82          // 72
+#define ZORA_SAPPHIRE_Y -42         // -46
+#define ZORA_SAPPHIRE_SIZE 24       // 24
+
+/* Quest Items */
+#define STONE_OF_AGONY_X -104   // -110
+#define STONE_OF_AGONY_Y 48     // 58
+#define STONE_OF_AGONY_SIZE 24  // 24
+
+#define GERUDO_CARD_X -76       // -86
+#define GERUDO_CARD_Y 48        // 58
+#define GERUDO_CARD_SIZE 24     // 24
+
+#define GOLD_SKULLTULA_X -102   // -110
+#define GOLD_SKULLTULA_Y 24     // 34
+#define GOLD_SKULLTULA_SIZE 24  // 24
+
+/* Piece of Heart */
+#define HEART_PIECE_X -38       // -54
+#define HEART_PIECE_Y 53        // 58
+#define HEART_PIECE_SIZE 48     // 48
+
+/* Song Notes Position X */ 
+#define SONG_PREVIEW_NOTE_1_X -90       // -98
+#define SONG_PREVIEW_NOTE_2_X -78       // -86
+#define SONG_PREVIEW_NOTE_3_X -66       // -74
+#define SONG_PREVIEW_NOTE_4_X -54       // -62
+#define SONG_PREVIEW_NOTE_5_X -42       // -50
+#define SONG_PREVIEW_NOTE_6_X -30       // -38
+#define SONG_PREVIEW_NOTE_7_X -18       // -26
+#define SONG_PREVIEW_NOTE_8_X -6        // -14
+
+#define SONG_PLAYBACK_NOTE_1_X -90      // -98
+#define SONG_PLAYBACK_NOTE_2_X -78      // -86
+#define SONG_PLAYBACK_NOTE_3_X -66      // -74
+#define SONG_PLAYBACK_NOTE_4_X -54      // -62
+#define SONG_PLAYBACK_NOTE_5_X -42      // -50
+#define SONG_PLAYBACK_NOTE_6_X -30      // -38
+#define SONG_PLAYBACK_NOTE_7_X -18      // -26
+#define SONG_PLAYBACK_NOTE_8_X -6       // -14
+
+/* Song Notes Position Y */
+#define SONG_PREVIEW_NOTE_1_Y -50       // -52
+#define SONG_PREVIEW_NOTE_2_Y -50       // -52
+#define SONG_PREVIEW_NOTE_3_Y -50       // -52
+#define SONG_PREVIEW_NOTE_4_Y -50       // -52
+#define SONG_PREVIEW_NOTE_5_Y -50       // -52
+#define SONG_PREVIEW_NOTE_6_Y -50       // -52
+#define SONG_PREVIEW_NOTE_7_Y -50       // -52
+#define SONG_PREVIEW_NOTE_8_Y -50       // -52
+
+#define SONG_PLAYBACK_NOTE_1_Y -50      // -52
+#define SONG_PLAYBACK_NOTE_2_Y -50      // -52
+#define SONG_PLAYBACK_NOTE_3_Y -50      // -52
+#define SONG_PLAYBACK_NOTE_4_Y -50      // -52
+#define SONG_PLAYBACK_NOTE_5_Y -50      // -52
+#define SONG_PLAYBACK_NOTE_6_Y -50      // -52
+#define SONG_PLAYBACK_NOTE_7_Y -50      // -52
+#define SONG_PLAYBACK_NOTE_8_Y -50      // -52
+
+/* Song Notes Size */                
+#define SONG_PREVIEW_NOTE_1_SIZE 16     // 16
+#define SONG_PREVIEW_NOTE_2_SIZE 16     // 16
+#define SONG_PREVIEW_NOTE_3_SIZE 16     // 16
+#define SONG_PREVIEW_NOTE_4_SIZE 16     // 16
+#define SONG_PREVIEW_NOTE_5_SIZE 16     // 16
+#define SONG_PREVIEW_NOTE_6_SIZE 16     // 16
+#define SONG_PREVIEW_NOTE_7_SIZE 16     // 16
+#define SONG_PREVIEW_NOTE_8_SIZE 16     // 16
+
+#define SONG_PLAYBACK_NOTE_1_SIZE 16    // 16
+#define SONG_PLAYBACK_NOTE_2_SIZE 16    // 16
+#define SONG_PLAYBACK_NOTE_3_SIZE 16    // 16
+#define SONG_PLAYBACK_NOTE_4_SIZE 16    // 16
+#define SONG_PLAYBACK_NOTE_5_SIZE 16    // 16
+#define SONG_PLAYBACK_NOTE_6_SIZE 16    // 16
+#define SONG_PLAYBACK_NOTE_7_SIZE 16    // 16
+#define SONG_PLAYBACK_NOTE_8_SIZE 16    // 16
+
+/* Skulltula Counter Shadow */
+#define GS_HUNDREDS_SHADOW_X -82    // -88
+#define GS_HUNDREDS_SHADOW_Y 24     // 34
+#define GS_HUNDREDS_SHADOW_SIZE 16  // 16
+
+#define GS_TENS_SHADOW_X -75        // -81
+#define GS_TENS_SHADOW_Y 24         // 34
+#define GS_TENS_SHADOW_SIZE 16      // 16
+
+#define GS_ONES_SHADOW_X -67        // -72
+#define GS_ONES_SHADOW_Y 24         // 34
+#define GS_ONES_SHADOW_SIZE 16      // 16
+
+/* Skulltula Counter Digits */
+#define GS_HUNDREDS_X -81       // -90
+#define GS_HUNDREDS_Y 25        // 36
+#define GS_HUNDREDS_SIZE 16     // 16
+
+#define GS_TENS_X -74           // -83
+#define GS_TENS_Y 25            // 36
+#define GS_TENS_SIZE 16         // 16
+
+#define GS_ONES_X -66           // -74
+#define GS_ONES_Y 25            // 36
+#define GS_ONES_SIZE 16         // 16
+///MDTA
+
+
+/* Quest Item X Positions
 static s16 D_8082B138[] = {
     74,  74,  46,  18,  18,  46,   -108, -90,  -72, -54, -36, -18, -108, -90, -72, -54,
     -36, -18, 20,  46,  72,  -110, -86,  -110, -54, -98, -86, -74, -62,  -50, -38, -26,
     -14, -98, -86, -74, -62, -50,  -38,  -26,  -14, -88, -81, -72, -90,  -83, -74,
 };
+*/
+static s16 D_8082B138[] = {
+    FOREST_MEDALLION_X,
+    FIRE_MEDALLION_X,
+    WATER_MEDALLION_X,
+    SPIRIT_MEDALLION_X,
+    SHADOW_MEDALLION_X,
+    LIGHT_MEDALLION_X,
 
+    MINUET_X,
+    BOLERO_X,
+    SERENADE_X,
+    REQUIEM_X,
+    NOCTURNE_X,
+    PRELUDE_X,
+
+    ZELDAS_LULLABY_X,
+    EPONAS_SONG_X,
+    SARIAS_SONG_X,
+    SUNS_SONG_X,
+    SONG_OF_TIME_X,
+    SONG_OF_STORMS_X,
+
+    KOKIRI_EMERALD_X,
+    GORON_RUBY_X,
+    ZORA_SAPPHIRE_X,
+
+    STONE_OF_AGONY_X,
+    GERUDO_CARD_X,
+    GOLD_SKULLTULA_X,
+
+    HEART_PIECE_X,
+
+    SONG_PREVIEW_NOTE_1_X,
+    SONG_PREVIEW_NOTE_2_X,
+    SONG_PREVIEW_NOTE_3_X,
+    SONG_PREVIEW_NOTE_4_X,
+    SONG_PREVIEW_NOTE_5_X,
+    SONG_PREVIEW_NOTE_6_X,
+    SONG_PREVIEW_NOTE_7_X,
+    SONG_PREVIEW_NOTE_8_X,
+
+    SONG_PLAYBACK_NOTE_1_X,
+    SONG_PLAYBACK_NOTE_2_X,
+    SONG_PLAYBACK_NOTE_3_X,
+    SONG_PLAYBACK_NOTE_4_X,
+    SONG_PLAYBACK_NOTE_5_X,
+    SONG_PLAYBACK_NOTE_6_X,
+    SONG_PLAYBACK_NOTE_7_X,
+    SONG_PLAYBACK_NOTE_8_X,
+
+    GS_HUNDREDS_SHADOW_X,
+    GS_TENS_SHADOW_X,
+    GS_ONES_SHADOW_X,
+
+    GS_HUNDREDS_X,
+    GS_TENS_X,
+    GS_ONES_X,
+};
+
+/* Quest Item Y Positions
 static s16 D_8082B198[] = {
     38, 6,   -12, 6,   38,  56,  -20, -20, -20, -20, -20, -20, 2,   2,   2,   2,   2,   2,  -46, -46, -46, 58, 58, 34,
     58, -52, -52, -52, -52, -52, -52, -52, -52, -52, -52, -52, -52, -52, -52, -52, -52, 34, 34,  34,  36,  36, 36,
 };
+*/
 
+static s16 D_8082B198[] = {
+    FOREST_MEDALLION_Y,
+    FIRE_MEDALLION_Y,
+    WATER_MEDALLION_Y,
+    SPIRIT_MEDALLION_Y,
+    SHADOW_MEDALLION_Y,
+    LIGHT_MEDALLION_Y,
+
+    MINUET_Y,
+    BOLERO_Y,
+    SERENADE_Y,
+    REQUIEM_Y,
+    NOCTURNE_Y,
+    PRELUDE_Y,
+
+    ZELDAS_LULLABY_Y,
+    EPONAS_SONG_Y,
+    SARIAS_SONG_Y,
+    SUNS_SONG_Y,
+    SONG_OF_TIME_Y,
+    SONG_OF_STORMS_Y,
+
+    KOKIRI_EMERALD_Y,
+    GORON_RUBY_Y,
+    ZORA_SAPPHIRE_Y,
+
+    STONE_OF_AGONY_Y,
+    GERUDO_CARD_Y,
+    GOLD_SKULLTULA_Y,
+
+    HEART_PIECE_Y,
+
+    /* Song Notes Display */
+    SONG_PREVIEW_NOTE_1_Y,
+    SONG_PREVIEW_NOTE_2_Y,
+    SONG_PREVIEW_NOTE_3_Y,
+    SONG_PREVIEW_NOTE_4_Y,
+    SONG_PREVIEW_NOTE_5_Y,
+    SONG_PREVIEW_NOTE_6_Y,
+    SONG_PREVIEW_NOTE_7_Y,
+    SONG_PREVIEW_NOTE_8_Y,
+    SONG_PLAYBACK_NOTE_1_Y,
+    SONG_PLAYBACK_NOTE_2_Y,
+    SONG_PLAYBACK_NOTE_3_Y,
+    SONG_PLAYBACK_NOTE_4_Y,
+    SONG_PLAYBACK_NOTE_5_Y,
+    SONG_PLAYBACK_NOTE_6_Y,
+    SONG_PLAYBACK_NOTE_7_Y,
+    SONG_PLAYBACK_NOTE_8_Y,
+
+    /* Skulltula Counter Digits */
+    GS_HUNDREDS_SHADOW_Y,
+    GS_TENS_SHADOW_Y,
+    GS_ONES_SHADOW_Y,
+
+    GS_HUNDREDS_Y,
+    GS_TENS_Y,
+    GS_ONES_Y,
+};
+
+/* Quest Item Sizes
 static s16 D_8082B1F8[] = {
     24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24,
     48, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16,
+};
+*/
+
+static s16 D_8082B1F8[] = {
+    FOREST_MEDALLION_SIZE,
+    FIRE_MEDALLION_SIZE,
+    WATER_MEDALLION_SIZE,
+    SPIRIT_MEDALLION_SIZE,
+    SHADOW_MEDALLION_SIZE,
+    LIGHT_MEDALLION_SIZE,
+
+    MINUET_SIZE,
+    BOLERO_SIZE,
+    SERENADE_SIZE,
+    REQUIEM_SIZE,
+    NOCTURNE_SIZE,
+    PRELUDE_SIZE,
+
+    ZELDAS_LULLABY_SIZE,
+    EPONAS_SONG_SIZE,
+    SARIAS_SONG_SIZE,
+    SUNS_SONG_SIZE,
+    SONG_OF_TIME_SIZE,
+    SONG_OF_STORMS_SIZE,
+
+    KOKIRI_EMERALD_SIZE,
+    GORON_RUBY_SIZE,
+    ZORA_SAPPHIRE_SIZE,
+
+    STONE_OF_AGONY_SIZE,
+    GERUDO_CARD_SIZE,
+    GOLD_SKULLTULA_SIZE,
+
+    HEART_PIECE_SIZE,
+
+    /* Song Notes Display Size */
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+
+    /* Skulltula Counter Digits */
+    GS_HUNDREDS_SHADOW_SIZE,
+    GS_TENS_SHADOW_SIZE,
+    GS_ONES_SHADOW_SIZE,
+
+    GS_HUNDREDS_SIZE,
+    GS_TENS_SIZE,
+    GS_ONES_SIZE,
 };
 
 void KaleidoScope_InitVertices(PlayState* play, GraphicsContext* gfxCtx) {
