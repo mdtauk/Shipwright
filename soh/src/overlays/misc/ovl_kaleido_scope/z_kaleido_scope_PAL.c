@@ -2592,10 +2592,66 @@ static s16 D_8082AE94[] = {
     0x0000,
     0x0000,
 };
+/* Replaced with decimal values.
 static s16 D_8082AE98[] = {
     0xFFDC, 0x000C, 0xFFEE, 0x0046, 0x0046, 0x0046, 0xFFA8, 0xFFA8, 0xFFA8,
     0xFFA8, 0xFFA8, 0xFFA8, 0xFFA8, 0xFFA8, 0xFF96, 0xFFC2, 0xFFD8, 0x0000,
 };
+*/
+
+/// MDTA
+/* ========================================================================= */
+/* Map Layout X Position - Definitions                                       */
+/* ========================================================================= */
+#define DUNGEON_MAP_LEFT_X -36      // -36
+#define DUNGEON_MAP_RIGHT_X 12       // 12
+#define DUNGEON_TITLE_X -91         // -18
+
+#define DUNGEON_BOSS_KEY_X 70       // 70
+#define DUNGEON_COMPASS_X 70        // 70
+#define DUNGEON_MAP_X 70            // 70
+
+#define FLOOR_ICON_1_X -88          // -88
+#define FLOOR_ICON_2_X -88          // -88
+#define FLOOR_ICON_3_X -88          // -88
+#define FLOOR_ICON_4_X -88          // -88
+#define FLOOR_ICON_5_X -88          // -88
+#define FLOOR_ICON_6_X -88          // -88
+#define FLOOR_ICON_7_X -88          // -88
+#define FLOOR_ICON_8_X -88          // -88
+
+#define MAP_LINK_HEAD_X -106        // -106
+#define MAP_SKULL_ICON_X -62        // -62
+#define MAP_GS_REWARD_X -108        // -40
+
+#define MAP_UNUSED_X 0
+
+static s16 D_8082AE98[] = {
+    DUNGEON_MAP_LEFT_X,
+    DUNGEON_MAP_RIGHT_X,
+    DUNGEON_TITLE_X,
+    
+    DUNGEON_BOSS_KEY_X,
+    DUNGEON_COMPASS_X,
+    DUNGEON_MAP_X,
+
+    FLOOR_ICON_1_X,
+    FLOOR_ICON_2_X,
+    FLOOR_ICON_3_X,
+    FLOOR_ICON_4_X,
+    FLOOR_ICON_5_X,
+    FLOOR_ICON_6_X,
+    FLOOR_ICON_7_X,
+    FLOOR_ICON_8_X,
+
+    MAP_LINK_HEAD_X,
+    MAP_SKULL_ICON_X,
+    MAP_GS_REWARD_X,
+
+    MAP_UNUSED_X,
+};
+//MDTA
+
 static s16 D_8082AEBC[] = {
     0x0000,
     0x0000,
@@ -2616,10 +2672,66 @@ static s16 D_8082AF10[] = {
     0x0000,
     0x0000,
 };
+/* Replaced with decimal values.
 static s16 D_8082AF14[] = {
     0x0030, 0x0030, 0x0060, 0x0018, 0x0018, 0x0018, 0x0018, 0x0018, 0x0018,
     0x0018, 0x0018, 0x0018, 0x0018, 0x0018, 0x0010, 0x0010, 0x0018, 0x0000,
 };
+*/
+
+/// MDTA
+/* ========================================================================= */
+/* Map Layout Width - Definitions                                            */
+/* ========================================================================= */
+#define DUNGEON_MAP_LEFT_WIDTH 48       // 48
+#define DUNGEON_MAP_RIGHT_WIDTH 48      // 48
+#define DUNGEON_TITLE_WIDTH 96          // 96
+
+#define DUNGEON_BOSS_KEY_WIDTH 24       // 24
+#define DUNGEON_COMPASS_WIDTH 24        // 24
+#define DUNGEON_MAP_WIDTH 24            // 24
+
+#define FLOOR_ICON_1_WIDTH 24           // 24
+#define FLOOR_ICON_2_WIDTH 24           // 24
+#define FLOOR_ICON_3_WIDTH 24           // 24
+#define FLOOR_ICON_4_WIDTH 24           // 24
+#define FLOOR_ICON_5_WIDTH 24           // 24
+#define FLOOR_ICON_6_WIDTH 24           // 24
+#define FLOOR_ICON_7_WIDTH 24           // 24
+#define FLOOR_ICON_8_WIDTH 24           // 24
+
+#define MAP_LINK_HEAD_WIDTH 16          // 16
+#define MAP_SKULL_ICON_WIDTH 16         // 16
+#define MAP_GS_REWARD_WIDTH 24          // 24
+
+#define MAP_UNUSED_WIDTH 0              // 0
+
+static s16 D_8082AF14[] = {
+    DUNGEON_MAP_LEFT_WIDTH,
+    DUNGEON_MAP_RIGHT_WIDTH,
+    DUNGEON_TITLE_WIDTH,
+
+    DUNGEON_BOSS_KEY_WIDTH,
+    DUNGEON_COMPASS_WIDTH,
+    DUNGEON_MAP_WIDTH,
+
+    FLOOR_ICON_1_WIDTH,
+    FLOOR_ICON_2_WIDTH,
+    FLOOR_ICON_3_WIDTH,
+    FLOOR_ICON_4_WIDTH,
+    FLOOR_ICON_5_WIDTH,
+    FLOOR_ICON_6_WIDTH,
+    FLOOR_ICON_7_WIDTH,
+    FLOOR_ICON_8_WIDTH,
+
+    MAP_LINK_HEAD_WIDTH,
+    MAP_SKULL_ICON_WIDTH,
+    MAP_GS_REWARD_WIDTH,
+
+    MAP_UNUSED_WIDTH,
+};
+// MDTA
+
 static s16 D_8082AF38[] = {
     0x0000,
     0x0000,
@@ -2635,10 +2747,67 @@ static s16 D_8082AF4C[] = {
     0x0000,
     0x0000,
 };
+/* Replaced with decimal values.
 static s16 D_8082AF50[] = {
     0x001C, 0x001C, 0x002E, 0x001C, 0xFFFE, 0xFFE0, 0x0032, 0x0024, 0x0016,
     0x0008, 0xFFFA, 0xFFEC, 0xFFDE, 0xFFD0, 0x0012, 0x0012, 0x0032, 0x0000,
 };
+*/
+
+
+/// MDTA
+/* ========================================================================= */
+/* Map Layout Y Positions - Definitions                                      */
+/* ========================================================================= */
+#define DUNGEON_MAP_LEFT_Y 28       // 28 
+#define DUNGEON_MAP_RIGHT_Y 28      // 28
+#define DUNGEON_TITLE_Y 55          // 46
+
+#define DUNGEON_BOSS_KEY_Y 28       // 28
+#define DUNGEON_COMPASS_Y -2        // -2
+#define DUNGEON_MAP_Y -32           // -32
+
+#define FLOOR_ICON_1_Y 50           // 50
+#define FLOOR_ICON_2_Y 36           // 36
+#define FLOOR_ICON_3_Y 22           // 22
+#define FLOOR_ICON_4_Y 8            // 8
+#define FLOOR_ICON_5_Y -6           // -6
+#define FLOOR_ICON_6_Y -20          // -20
+#define FLOOR_ICON_7_Y -34          // -34
+#define FLOOR_ICON_8_Y -48          // -48
+
+#define MAP_LINK_HEAD_Y 18          // 18
+#define MAP_SKULL_ICON_Y 18         // 18
+#define MAP_GS_REWARD_Y 60          // 50
+
+#define MAP_UNUSED_Y 0              // 0
+
+static s16 D_8082AF50[] = {
+    DUNGEON_MAP_LEFT_Y,
+    DUNGEON_MAP_RIGHT_Y,
+    DUNGEON_TITLE_Y,
+
+    DUNGEON_BOSS_KEY_Y,
+    DUNGEON_COMPASS_Y,
+    DUNGEON_MAP_Y,
+
+    FLOOR_ICON_1_Y,
+    FLOOR_ICON_2_Y,
+    FLOOR_ICON_3_Y,
+    FLOOR_ICON_4_Y,
+    FLOOR_ICON_5_Y,
+    FLOOR_ICON_6_Y,
+    FLOOR_ICON_7_Y,
+    FLOOR_ICON_8_Y,
+
+    MAP_LINK_HEAD_Y,
+    MAP_SKULL_ICON_Y,
+    MAP_GS_REWARD_Y,
+
+    MAP_UNUSED_Y,
+};
+// MDTA
+
 static s16 D_8082AF74[] = {
     0x0000,
     0x0000,
@@ -2659,10 +2828,67 @@ static s16 D_8082AFC8[] = {
     0x0000,
     0x0000,
 };
+/* Replaced with decimal values.
 static s16 D_8082AFCC[] = {
     0x0055, 0x0055, 0x0010, 0x0018, 0x0018, 0x0018, 0x0010, 0x0010, 0x0010,
     0x0010, 0x0010, 0x0010, 0x0010, 0x0010, 0x0010, 0x0010, 0x0018, 0x0000,
 };
+*/
+
+/// MDTA
+/* ========================================================================= */
+/* Map Layout Height - Definitions                                           */
+/* ========================================================================= */
+#define DUNGEON_MAP_LEFT_HEIGHT 85      // 85
+#define DUNGEON_MAP_RIGHT_HEIGHT 85     // 85   
+#define DUNGEON_TITLE_HEIGHT 16         // 16
+
+#define DUNGEON_BOSS_KEY_HEIGHT 24      // 24
+#define DUNGEON_COMPASS_HEIGHT 24       // 24
+#define DUNGEON_MAP_HEIGHT 24           // 24
+
+#define FLOOR_ICON_1_HEIGHT 16          // 16
+#define FLOOR_ICON_2_HEIGHT 16          // 16
+#define FLOOR_ICON_3_HEIGHT 16          // 16
+#define FLOOR_ICON_4_HEIGHT 16          // 16
+#define FLOOR_ICON_5_HEIGHT 16          // 16
+#define FLOOR_ICON_6_HEIGHT 16          // 16
+#define FLOOR_ICON_7_HEIGHT 16          // 16
+#define FLOOR_ICON_8_HEIGHT 16          // 16
+
+#define MAP_LINK_HEAD_HEIGHT 16         // 16
+#define MAP_SKULL_ICON_HEIGHT 16        // 16
+
+#define MAP_GS_REWARD_HEIGHT 24         // 24
+
+#define MAP_UNUSED_HEIGHT 0             // 0
+
+static s16 D_8082AFCC[] = {
+    DUNGEON_MAP_LEFT_HEIGHT,
+    DUNGEON_MAP_RIGHT_HEIGHT,
+    DUNGEON_TITLE_HEIGHT,
+
+    DUNGEON_BOSS_KEY_HEIGHT,
+    DUNGEON_COMPASS_HEIGHT,
+    DUNGEON_MAP_HEIGHT,
+
+    FLOOR_ICON_1_HEIGHT,
+    FLOOR_ICON_2_HEIGHT,
+    FLOOR_ICON_3_HEIGHT,
+    FLOOR_ICON_4_HEIGHT,
+    FLOOR_ICON_5_HEIGHT,
+    FLOOR_ICON_6_HEIGHT,
+    FLOOR_ICON_7_HEIGHT,
+    FLOOR_ICON_8_HEIGHT,
+
+    MAP_LINK_HEAD_HEIGHT,
+    MAP_SKULL_ICON_HEIGHT,
+    MAP_GS_REWARD_HEIGHT,
+
+    MAP_UNUSED_HEIGHT,
+};
+// MDTA
+
 static s16 D_8082AFF0[] = {
     0x0000,
     0x0000,
@@ -2983,6 +3209,14 @@ static s16 D_8082B12C[] = { -114, 12, 44, 76 };
 static u8 D_8082B134[] = { 1, 5, 9, 13 };
 
 
+/* Quest Item X Positions
+static s16 D_8082B138[] = {
+    74,  74,  46,  18,  18,  46,   -108, -90,  -72, -54, -36, -18, -108, -90, -72, -54,
+    -36, -18, 20,  46,  72,  -110, -86,  -110, -54, -98, -86, -74, -62,  -50, -38, -26,
+    -14, -98, -86, -74, -62, -50,  -38,  -26,  -14, -88, -81, -72, -90,  -83, -74,
+};
+*/
+
 /// MDTA
 /* ========================================================================= */
 /* Quest Status Layout - Definitions                                         */
@@ -3152,40 +3386,33 @@ static u8 D_8082B134[] = { 1, 5, 9, 13 };
 #define SONG_PLAYBACK_NOTE_8_SIZE 16    // 16
 
 /* Skulltula Counter Shadow */
-#define GS_HUNDREDS_SHADOW_X -82    // -88
+#define GS_HUNDREDS_SHADOW_X -83    // -88
 #define GS_HUNDREDS_SHADOW_Y 24     // 34
 #define GS_HUNDREDS_SHADOW_SIZE 16  // 16
 
-#define GS_TENS_SHADOW_X -75        // -81
+#define GS_TENS_SHADOW_X -76        // -81
 #define GS_TENS_SHADOW_Y 24         // 34
 #define GS_TENS_SHADOW_SIZE 16      // 16
 
-#define GS_ONES_SHADOW_X -67        // -72
+#define GS_ONES_SHADOW_X -68        // -72
 #define GS_ONES_SHADOW_Y 24         // 34
 #define GS_ONES_SHADOW_SIZE 16      // 16
 
 /* Skulltula Counter Digits */
-#define GS_HUNDREDS_X -81       // -90
+#define GS_HUNDREDS_X -82       // -90
 #define GS_HUNDREDS_Y 25        // 36
 #define GS_HUNDREDS_SIZE 16     // 16
 
-#define GS_TENS_X -74           // -83
+#define GS_TENS_X -75           // -83
 #define GS_TENS_Y 25            // 36
 #define GS_TENS_SIZE 16         // 16
 
-#define GS_ONES_X -66           // -74
+#define GS_ONES_X -67           // -74
 #define GS_ONES_Y 25            // 36
 #define GS_ONES_SIZE 16         // 16
 ///MDTA
 
 
-/* Quest Item X Positions
-static s16 D_8082B138[] = {
-    74,  74,  46,  18,  18,  46,   -108, -90,  -72, -54, -36, -18, -108, -90, -72, -54,
-    -36, -18, 20,  46,  72,  -110, -86,  -110, -54, -98, -86, -74, -62,  -50, -38, -26,
-    -14, -98, -86, -74, -62, -50,  -38,  -26,  -14, -88, -81, -72, -90,  -83, -74,
-};
-*/
 static s16 D_8082B138[] = {
     FOREST_MEDALLION_X,
     FIRE_MEDALLION_X,
