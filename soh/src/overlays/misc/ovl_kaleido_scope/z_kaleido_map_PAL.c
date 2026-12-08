@@ -403,15 +403,16 @@ void KaleidoScope_DrawWorldMap(PlayState* play, GraphicsContext* gfxCtx) {
     static u16 cloudFlagNums[] = {
         0x05, 0x00, 0x13, 0x0E, 0x0F, 0x01, 0x02, 0x10, 0x12, 0x03, 0x07, 0x08, 0x09, 0x0C, 0x0B, 0x06,
     };
-    static s16 pointPulsePrimColor[] = { 0, 0, 255 };
+    static s16 pointPulsePrimColor[] = { 255, 33, 33 };
     static s16 pointPrimColors[][3] = {
-        { 0, 0, 255 },
-        { 255, 255, 0 },
+        { 232, 210, 186 },  // Blue     0, 0, 255
+        { 90, 0, 0 },    // Yellow   255, 255, 0
     };
-    static s16 pointPulseEnvColor[] = { 255, 255, 0 };
+    static s16 pointPulseEnvColor[] = { 58, 47, 29 };
+
     static s16 pointEnvColors[][3] = {
-        { 255, 255, 0 },
-        { 0, 0, 255 },
+        { 58, 47, 29 },      // Yellow   255, 255, 0
+        { 240, 40, 40 },   // Blue     0, 0, 255
     };
     static s16 pointPulseStage = 1;
     static s16 pointPulseTimer = 20;
@@ -636,9 +637,20 @@ void KaleidoScope_DrawWorldMap(PlayState* play, GraphicsContext* gfxCtx) {
 
         Gfx_SetupDL_42Opa(gfxCtx);
 
+        /*
         gDPSetCombineLERP(POLY_OPA_DISP++, 1, 0, PRIMITIVE, 0, TEXEL0, 0, PRIMITIVE, 0, 1, 0, PRIMITIVE, 0, TEXEL0, 0,
                           PRIMITIVE, 0);
-        gDPSetPrimColor(POLY_OPA_DISP++, 0, 0, 235, 235, 235, pauseCtx->alpha);
+        */
+
+        /// MDTA Blending Colours
+        gDPSetCombineLERP(POLY_OPA_DISP++,
+            PRIMITIVE, ENVIRONMENT, TEXEL0, ENVIRONMENT,
+            TEXEL0, 0, PRIMITIVE, 0,
+            PRIMITIVE, ENVIRONMENT, TEXEL0, ENVIRONMENT,
+            TEXEL0, 0, PRIMITIVE, 0);
+
+        gDPSetEnvColor(POLY_OPA_DISP++, 77, 30, 6, 255); // Cloud Texture Colours?
+        gDPSetPrimColor(POLY_OPA_DISP++, 0, 0, 247, 247, 229, pauseCtx->alpha); // Cloud Texture Colours?
 
         for (k = 0; k < 15; k += 8) {
             gSPVertex(POLY_OPA_DISP++, &pauseCtx->mapPageVtx[60 + k * 4], 32, 0);
@@ -646,8 +658,9 @@ void KaleidoScope_DrawWorldMap(PlayState* play, GraphicsContext* gfxCtx) {
             for (j = i = 0; i < 8; i++, j += 4) {
                 if (!(gSaveContext.worldMapAreaData & gBitFlags[cloudFlagNums[k + i]])) {
                     gDPLoadTextureBlock_4b(POLY_OPA_DISP++, cloudTexs[k + i], G_IM_FMT_I, D_8082AAEC[k + i],
-                                           D_8082AB2C[k + i], 0, G_TX_WRAP | G_TX_NOMIRROR, G_TX_WRAP | G_TX_NOMIRROR,
-                                           G_TX_NOMASK, G_TX_NOMASK, G_TX_NOLOD, G_TX_NOLOD);
+                                            D_8082AB2C[k + i], 0, G_TX_WRAP | G_TX_NOMIRROR,
+                                            G_TX_WRAP | G_TX_NOMIRROR, G_TX_NOMASK, G_TX_NOMASK, G_TX_NOLOD,
+                                            G_TX_NOLOD);
 
                     gSP1Quadrangle(POLY_OPA_DISP++, j, j + 2, j + 3, j + 1, 0);
                 }
@@ -680,7 +693,7 @@ void KaleidoScope_DrawWorldMap(PlayState* play, GraphicsContext* gfxCtx) {
         gSPVertex(POLY_OPA_DISP++, &pauseCtx->mapPageVtx[172], 4, 0);
 
         gDPSetCombineMode(POLY_OPA_DISP++, G_CC_MODULATEIA_PRIM, G_CC_MODULATEIA_PRIM);
-        gDPSetPrimColor(POLY_OPA_DISP++, 0, 0, 100, 255, 255, pauseCtx->alpha);
+        gDPSetPrimColor(POLY_OPA_DISP++, 0, 255, 255, 255, 255, pauseCtx->alpha); // Area Box colour
 
         gDPLoadTextureBlock_4b(POLY_OPA_DISP++, areaBoxTexs[((void)0, (gSaveContext.worldMapArea))], G_IM_FMT_IA,
                                areaBoxWidths[((void)0, (gSaveContext.worldMapArea))],

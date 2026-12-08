@@ -896,13 +896,170 @@ static void* mapNameTextures[] = {
     /* 21 */ gGanonsCastlePositionNameJPNTex,
 };
 
+/// MDTA
+/* ========================================================================= */
+/* Would Map Cloud Width - Definitions                                       */
+/* ========================================================================= */
+#define WORLD_MAP_CLOUD_16_WIDTH 32     // 32
+#define WORLD_MAP_CLOUD_15_WIDTH 112    // 112
+#define WORLD_MAP_CLOUD_14_WIDTH 32     // 32
+#define WORLD_MAP_CLOUD_13_WIDTH 48     // 48
+#define WORLD_MAP_CLOUD_12_WIDTH 32     // 32
+#define WORLD_MAP_CLOUD_11_WIDTH 32     // 32
+#define WORLD_MAP_CLOUD_10_WIDTH 32     // 32
+#define WORLD_MAP_CLOUD_9_WIDTH 48      // 48
+#define WORLD_MAP_CLOUD_8_WIDTH 32      // 32
+#define WORLD_MAP_CLOUD_7_WIDTH 64      // 64
+#define WORLD_MAP_CLOUD_6_WIDTH 32      // 32
+#define WORLD_MAP_CLOUD_5_WIDTH 48      // 48
+#define WORLD_MAP_CLOUD_4_WIDTH 48      // 48
+#define WORLD_MAP_CLOUD_3_WIDTH 48      // 48
+#define WORLD_MAP_CLOUD_2_WIDTH 48      // 48
+#define WORLD_MAP_CLOUD_1_WIDTH 64      // 64
+
+#define MAP_POINT_WIDTH_WASTELAND 8      // 8
+#define MAP_POINT_WIDTH_GERUDOFORTRESS 8 // 8
+#define MAP_POINT_WIDTH_GERUDOVALLEY 8   // 8
+#define MAP_POINT_WIDTH_LAKEHYLIA 8      // 8
+#define MAP_POINT_WIDTH_LONLONRANCH 8    // 8
+#define MAP_POINT_WIDTH_CASTLETOWN 8     // 8
+#define MAP_POINT_WIDTH_HYRULEFIELD 8    // 8
+#define MAP_POINT_WIDTH_DEATHMOUNTAIN 8  // 8
+#define MAP_POINT_WIDTH_KAKARIKO 8       // 8
+#define MAP_POINT_WIDTH_LOSTWOODS 8      // 8
+#define MAP_POINT_WIDTH_KOKIRIFOREST 8   // 8
+#define MAP_POINT_WIDTH_ZORADOMAIN 8     // 8
+
+#define CURRENT_LOCATION_NAME_WIDTH 80      // 80
+#define CURRENT_LOCATION_LABEL_WIDTH 64     // 64
+
+/* Replacing with variables for modifying
 s16 D_8082AAEC[] = {
     32, 112, 32, 48, 32, 32, 32, 48, 32, 64, 32, 48, 48, 48, 48, 64, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 64,
 };
+*/
 
+/// MDTA World Map Cloud Widths
+s16 D_8082AAEC[] = {
+    WORLD_MAP_CLOUD_16_WIDTH,
+    WORLD_MAP_CLOUD_15_WIDTH,
+    WORLD_MAP_CLOUD_14_WIDTH,
+    WORLD_MAP_CLOUD_13_WIDTH,
+    WORLD_MAP_CLOUD_12_WIDTH,
+    WORLD_MAP_CLOUD_11_WIDTH,
+    WORLD_MAP_CLOUD_10_WIDTH,
+    WORLD_MAP_CLOUD_9_WIDTH,
+    WORLD_MAP_CLOUD_8_WIDTH,
+    WORLD_MAP_CLOUD_7_WIDTH,
+    WORLD_MAP_CLOUD_6_WIDTH,
+    WORLD_MAP_CLOUD_5_WIDTH,
+    WORLD_MAP_CLOUD_4_WIDTH,
+    WORLD_MAP_CLOUD_3_WIDTH,
+    WORLD_MAP_CLOUD_2_WIDTH,
+    WORLD_MAP_CLOUD_1_WIDTH,
+
+    MAP_POINT_WIDTH_WASTELAND,
+    MAP_POINT_WIDTH_GERUDOFORTRESS,
+    MAP_POINT_WIDTH_GERUDOVALLEY,
+    MAP_POINT_WIDTH_LAKEHYLIA,
+    MAP_POINT_WIDTH_LONLONRANCH,
+    MAP_POINT_WIDTH_CASTLETOWN,
+    MAP_POINT_WIDTH_HYRULEFIELD,
+    MAP_POINT_WIDTH_DEATHMOUNTAIN,
+    MAP_POINT_WIDTH_KAKARIKO,
+    MAP_POINT_WIDTH_LOSTWOODS,
+    MAP_POINT_WIDTH_KOKIRIFOREST,
+    MAP_POINT_WIDTH_ZORADOMAIN,
+
+    8,
+    8,
+    CURRENT_LOCATION_NAME_WIDTH,
+    CURRENT_LOCATION_LABEL_WIDTH,
+};
+
+
+/// MDTA
+/* ========================================================================= */
+/* Would Map Cloud Height - Definitions                                      */
+/* ========================================================================= */
+#define WORLD_MAP_CLOUD_16_HEIGHT 24    // 24
+#define WORLD_MAP_CLOUD_15_HEIGHT 72    // 72
+#define WORLD_MAP_CLOUD_14_HEIGHT 13    // 13
+#define WORLD_MAP_CLOUD_13_HEIGHT 22    // 22
+#define WORLD_MAP_CLOUD_12_HEIGHT 19    // 19
+#define WORLD_MAP_CLOUD_11_HEIGHT 20    // 20
+#define WORLD_MAP_CLOUD_10_HEIGHT 19    // 19
+#define WORLD_MAP_CLOUD_9_HEIGHT 27     // 27 
+#define WORLD_MAP_CLOUD_8_HEIGHT 14     // 14 
+#define WORLD_MAP_CLOUD_7_HEIGHT 26     // 26 
+#define WORLD_MAP_CLOUD_6_HEIGHT 22     // 22 
+#define WORLD_MAP_CLOUD_5_HEIGHT 21     // 21 
+#define WORLD_MAP_CLOUD_4_HEIGHT 49     // 49 
+#define WORLD_MAP_CLOUD_3_HEIGHT 32     // 32 
+#define WORLD_MAP_CLOUD_2_HEIGHT 45     // 45 
+#define WORLD_MAP_CLOUD_1_HEIGHT 60     // 60
+
+#define MAP_POINT_HEIGHT_WASTELAND 8        // 8
+#define MAP_POINT_HEIGHT_GERUDOFORTRESS 8   // 8
+#define MAP_POINT_HEIGHT_GERUDOVALLEY 8     // 8
+#define MAP_POINT_HEIGHT_LAKEHYLIA 8        // 8
+#define MAP_POINT_HEIGHT_LONLONRANCH 8      // 8
+#define MAP_POINT_HEIGHT_CASTLETOWN 8       // 8
+#define MAP_POINT_HEIGHT_HYRULEFIELD 8      // 8
+#define MAP_POINT_HEIGHT_DEATHMOUNTAIN 8    // 8
+#define MAP_POINT_HEIGHT_KAKARIKO 8         // 8
+#define MAP_POINT_HEIGHT_LOSTWOODS 8        // 8
+#define MAP_POINT_HEIGHT_KOKIRIFOREST 8     // 8
+#define MAP_POINT_HEIGHT_ZORADOMAIN 8       // 8
+
+#define CURRENT_LOCATION_NAME_HEIGHT 32     // 32
+#define CURRENT_LOCATION_LABEL_HEIGHT 8     // 8
+
+/* Replacing with variables for modifying
 s16 D_8082AB2C[] = {
     24, 72, 13, 22, 19, 20, 19, 27, 14, 26, 22, 21, 49, 32, 45, 60, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 16, 32, 8,
 };
+*/
+
+
+/// MDTA World Map Cloud Heights
+s16 D_8082AB2C[] = {
+    WORLD_MAP_CLOUD_16_HEIGHT,
+    WORLD_MAP_CLOUD_15_HEIGHT,
+    WORLD_MAP_CLOUD_14_HEIGHT,
+    WORLD_MAP_CLOUD_13_HEIGHT,
+    WORLD_MAP_CLOUD_12_HEIGHT,
+    WORLD_MAP_CLOUD_11_HEIGHT,
+    WORLD_MAP_CLOUD_10_HEIGHT,
+    WORLD_MAP_CLOUD_9_HEIGHT,
+    WORLD_MAP_CLOUD_8_HEIGHT,
+    WORLD_MAP_CLOUD_7_HEIGHT,
+    WORLD_MAP_CLOUD_6_HEIGHT,
+    WORLD_MAP_CLOUD_5_HEIGHT,
+    WORLD_MAP_CLOUD_4_HEIGHT,
+    WORLD_MAP_CLOUD_3_HEIGHT,
+    WORLD_MAP_CLOUD_2_HEIGHT,
+    WORLD_MAP_CLOUD_1_HEIGHT,
+
+    MAP_POINT_HEIGHT_WASTELAND,
+    MAP_POINT_HEIGHT_GERUDOFORTRESS,
+    MAP_POINT_HEIGHT_GERUDOVALLEY,
+    MAP_POINT_HEIGHT_LAKEHYLIA,
+    MAP_POINT_HEIGHT_LONLONRANCH,
+    MAP_POINT_HEIGHT_CASTLETOWN,
+    MAP_POINT_HEIGHT_HYRULEFIELD,
+    MAP_POINT_HEIGHT_DEATHMOUNTAIN,
+    MAP_POINT_HEIGHT_KAKARIKO,
+    MAP_POINT_HEIGHT_LOSTWOODS,
+    MAP_POINT_HEIGHT_KOKIRIFOREST,
+    MAP_POINT_HEIGHT_ZORADOMAIN,
+
+    8,
+    16,
+    CURRENT_LOCATION_NAME_HEIGHT,
+    CURRENT_LOCATION_LABEL_HEIGHT,
+};
+
 
 static u8 D_8082AB6C[][ARRAY_COUNT(gSaveContext.buttonStatus)] = {
     { BTN_ENABLED, BTN_DISABLED, BTN_DISABLED, BTN_DISABLED, BTN_ENABLED, BTN_DISABLED, BTN_DISABLED, BTN_DISABLED,
@@ -2656,11 +2813,94 @@ static s16 D_8082AEBC[] = {
     0x0000,
     0x0000,
 };
+
+
+/// MDTA
+/* ========================================================================= */
+/* Map Layout X Position - Definitions                                       */
+/* ========================================================================= */
+#define MAP_CLOUD_X_16 47        // 47
+#define MAP_CLOUD_X_15 -49       // -49
+#define MAP_CLOUD_X_14 -17       // -17
+#define MAP_CLOUD_X_13 -15       // -15
+#define MAP_CLOUD_X_12 -9        // -9
+#define MAP_CLOUD_X_11 24        // 24
+#define MAP_CLOUD_X_10 43        // 43
+#define MAP_CLOUD_X_09 14        // 14
+#define MAP_CLOUD_X_08 9         // 9
+#define MAP_CLOUD_X_07 38        // 38
+#define MAP_CLOUD_X_06 82        // 82
+#define MAP_CLOUD_X_05 71        // 71
+#define MAP_CLOUD_X_04 -76       // -76
+#define MAP_CLOUD_X_03 -87       // -87
+#define MAP_CLOUD_X_02 -108      // -108
+#define MAP_CLOUD_X_01 -54       // -54
+
+#define MAP_POINT_X_WASTELAND -93         // -93
+#define MAP_POINT_X_GERUDOFORTRESS -67    // -67
+#define MAP_POINT_X_GERUDOVALLEY -56      // -56
+#define MAP_POINT_X_LAKEHYLIA -33         // -33
+#define MAP_POINT_X_LONLONRANCH -10       // -10
+#define MAP_POINT_X_CASTLETOWN 1          // 1
+#define MAP_POINT_X_HYRULEFIELD 14        // 14
+#define MAP_POINT_X_DEATHMOUNTAIN 24      // 24
+#define MAP_POINT_X_KAKARIKO 35           // 35
+#define MAP_POINT_X_LOSTWOODS 58          // 58
+#define MAP_POINT_X_KOKIRIFOREST 74       // 74
+#define MAP_POINT_X_ZORADOMAIN 89         // 89
+
+#define TEST_VALUE_28 0                 // 0
+#define TEST_VALUE_29 -58               // -58
+#define CURRENT_LOCATION_NAME_X 29      // 19
+#define CURRENT_LOCATION_LABEL_X 36     // 28
+
+/* Replace Hex with decimal variables.
 static s16 D_8082AEC0[] = {
     0x002F, 0xFFCF, 0xFFEF, 0xFFF1, 0xFFF7, 0x0018, 0x002B, 0x000E, 0x0009, 0x0026, 0x0052,
     0x0047, 0xFFB4, 0xFFA9, 0xFF94, 0xFFCA, 0xFFA3, 0xFFBD, 0xFFC8, 0xFFDF, 0xFFF6, 0x0001,
     0x000E, 0x0018, 0x0023, 0x003A, 0x004A, 0x0059, 0x0000, 0xFFC6, 0x0013, 0x001C,
 };
+*/
+
+/// MDTA World Map Cloud and Area Markers
+static s16 D_8082AEC0[] = {
+    MAP_CLOUD_X_16,
+    MAP_CLOUD_X_15,
+    MAP_CLOUD_X_14,
+    MAP_CLOUD_X_13,
+    MAP_CLOUD_X_12,
+    MAP_CLOUD_X_11,
+    MAP_CLOUD_X_10,
+    MAP_CLOUD_X_09,
+    MAP_CLOUD_X_08,
+    MAP_CLOUD_X_07,
+    MAP_CLOUD_X_06,
+    MAP_CLOUD_X_05,
+    MAP_CLOUD_X_04,
+    MAP_CLOUD_X_03,
+    MAP_CLOUD_X_02,
+    MAP_CLOUD_X_01,
+
+    MAP_POINT_X_WASTELAND,
+    MAP_POINT_X_GERUDOFORTRESS,
+    MAP_POINT_X_GERUDOVALLEY,
+    MAP_POINT_X_LAKEHYLIA,
+    MAP_POINT_X_LONLONRANCH,
+    MAP_POINT_X_CASTLETOWN,
+    MAP_POINT_X_HYRULEFIELD,
+    MAP_POINT_X_DEATHMOUNTAIN,
+    MAP_POINT_X_KAKARIKO,
+    MAP_POINT_X_LOSTWOODS,
+    MAP_POINT_X_KOKIRIFOREST,
+    MAP_POINT_X_ZORADOMAIN,
+
+    TEST_VALUE_28,
+    TEST_VALUE_29,
+    CURRENT_LOCATION_NAME_X,
+    CURRENT_LOCATION_LABEL_X,
+};
+// MDTA
+
 static s16 D_8082AF00[] = {
     0xFFB4, 0xFFC6, 0x000A, 0xFFC6, 0x000A, 0x0000,
 };
@@ -2812,11 +3052,96 @@ static s16 D_8082AF74[] = {
     0x0000,
     0x0000,
 };
+
+
+/// MDTA
+/* ========================================================================= */
+/* Map Layout Y Position - Definitions                                       */
+/* ========================================================================= */
+
+#define MAP_CLOUD_Y_16 15       // 15
+#define MAP_CLOUD_Y_15 40       // 40
+#define MAP_CLOUD_Y_14 11       // 11
+#define MAP_CLOUD_Y_13 45       // 45
+#define MAP_CLOUD_Y_12 52       // 52
+#define MAP_CLOUD_Y_11 37       // 37
+#define MAP_CLOUD_Y_10 36       // 36
+#define MAP_CLOUD_Y_09 57       // 57
+#define MAP_CLOUD_Y_08 54       // 54
+#define MAP_CLOUD_Y_07 33       // 33
+#define MAP_CLOUD_Y_06 31       // 31
+#define MAP_CLOUD_Y_05 45       // 45
+#define MAP_CLOUD_Y_04 32       // 32
+#define MAP_CLOUD_Y_03 42       // 42
+#define MAP_CLOUD_Y_02 49       // 49
+#define MAP_CLOUD_Y_01 -10      // -10
+
+#define MAP_POINT_Y_WASTELAND 31        // 31
+#define MAP_POINT_Y_GERUDOFORTRESS 27   // 27
+#define MAP_POINT_Y_GERUDOVALLEY 15     // 15
+#define MAP_POINT_Y_LAKEHYLIA -49       // -49
+#define MAP_POINT_Y_LONLONRANCH 8       // 8
+#define MAP_POINT_Y_CASTLETOWN 38       // 38
+#define MAP_POINT_Y_HYRULEFIELD 7       // 7
+#define MAP_POINT_Y_DEATHMOUNTAIN 47    // 47
+#define MAP_POINT_Y_KAKARIKO 30         // 30
+#define MAP_POINT_Y_LOSTWOODS 1         // 1
+#define MAP_POINT_Y_KOKIRIFOREST -9     // -9
+#define MAP_POINT_Y_ZORADOMAIN 25       // 25
+
+#define TEST_VALUE_Y_28 0               // 0
+#define TEST_VALUE_Y_29 1               // 1
+#define CURRENT_LOCATION_NAME_Y -40     // -32
+#define CURRENT_LOCATION_LABEL_Y -34    // -26
+
+
+/* Values replaced with decimal variables.
 static s16 D_8082AF78[] = {
     0x000F, 0x0028, 0x000B, 0x002D, 0x0034, 0x0025, 0x0024, 0x0039, 0x0036, 0x0021, 0x001F,
     0x002D, 0x0020, 0x002A, 0x0031, 0xFFF6, 0x001F, 0x001B, 0x000F, 0xFFCF, 0x0008, 0x0026,
     0x0007, 0x002F, 0x001E, 0x0001, 0xFFF7, 0x0019, 0x0000, 0x0001, 0xFFE0, 0xFFE6,
 };
+*/
+
+/// MDTA World Map Cloud and Area Markers
+static s16 D_8082AF78[] = {
+    MAP_CLOUD_Y_16,
+    MAP_CLOUD_Y_15,
+    MAP_CLOUD_Y_14,
+    MAP_CLOUD_Y_13,
+    MAP_CLOUD_Y_12,
+    MAP_CLOUD_Y_11,
+    MAP_CLOUD_Y_10,
+    MAP_CLOUD_Y_09,
+    MAP_CLOUD_Y_08,
+    MAP_CLOUD_Y_07,
+    MAP_CLOUD_Y_06,
+    MAP_CLOUD_Y_05,
+    MAP_CLOUD_Y_04,
+    MAP_CLOUD_Y_03,
+    MAP_CLOUD_Y_02,
+    MAP_CLOUD_Y_01,
+
+    MAP_POINT_Y_WASTELAND,
+    MAP_POINT_Y_GERUDOFORTRESS,
+    MAP_POINT_Y_GERUDOVALLEY,
+    MAP_POINT_Y_LAKEHYLIA,
+    MAP_POINT_Y_LONLONRANCH,
+    MAP_POINT_Y_CASTLETOWN,
+    MAP_POINT_Y_HYRULEFIELD,
+    MAP_POINT_Y_DEATHMOUNTAIN,
+    MAP_POINT_Y_KAKARIKO,
+    MAP_POINT_Y_LOSTWOODS,
+    MAP_POINT_Y_KOKIRIFOREST,
+    MAP_POINT_Y_ZORADOMAIN,
+
+    TEST_VALUE_Y_28,
+    TEST_VALUE_Y_29,
+    CURRENT_LOCATION_NAME_Y,
+    CURRENT_LOCATION_LABEL_Y,
+};
+// MDTA
+
 static s16 D_8082AFB8[] = {
     0x0024, 0x000A, 0x000A, 0xFFFA, 0xFFFA, 0x0000,
 };
